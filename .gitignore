@@ -7,3 +7,6 @@ dbt/target/
 dbt/logs/
 dbt/dbt_packages/
 logs/
+
+# Données générées (jamais dans git : elles se régénèrent avec le script)
+data/

@@ -7,6 +7,8 @@ Une enseigne de beauté fictive a trois systèmes et trois identifiants clients.
 ## Documentation
 
 - [Note de cadrage](docs/01_note_de_cadrage.md)
+- [Dictionnaire de données](docs/02_dictionnaire_donnees.md)
+- [Générateur de données](data_generator/README.md)
 
 ## Arborescence
 
@@ -20,7 +22,9 @@ docs/             cadrage, dictionnaire de données, architecture
 ## Avancement
 
 - [x] Phase 1 · Tâche 1.1 : note de cadrage
-- [ ] Phase 1 · Tâches 1.2 à 1.4 : environnement, données, architecture
+- [x] Phase 1 · Tâche 1.2 : environnement GCP et dbt
+- [x] Phase 1 · Tâche 1.3 : dictionnaire et génération des données
+- [ ] Phase 1 · Tâche 1.4 : schéma d'architecture
 - [ ] Phase 2 : ingestion et modélisation
 - [ ] Phase 3 : qualité, RGPD, automatisation
 - [ ] Phase 4 : tableau de bord et présentation
